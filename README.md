@@ -1,16 +1,46 @@
-# React + Vite
+# React Job Cards
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple React mini project created while learning **React Props** and **Component Reusability**.
 
-Currently, two official plugins are available:
+This project displays multiple job cards using a reusable `Card` component. The job data is stored in an array of objects and rendered dynamically using the `map()` method.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## React Compiler
+* React Functional Components
+* Props
+* Dynamic Rendering with `map()`
+* Reusable Card Component
+* Simple CSS Styling
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies Used
 
-## Expanding the ESLint configuration
+* React
+* JavaScript (ES6)
+* CSS
+* Vite
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Concepts Practiced
+
+* Components
+* Props
+* Array of Objects
+* `map()`
+* `key` Prop
+
+## Getting Started
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the project:
+
+```bash
+npm run dev
+```
+
+## Learning Purpose
+
+This project was built as a practice exercise to improve understanding of React components, props, and rendering data dynamically.
